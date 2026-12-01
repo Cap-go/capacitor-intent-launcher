@@ -1888,27 +1888,4 @@ export enum ActivityAction {
    * Opens search settings.
    */
   SEARCH_SETTINGS = 'android.search.action.SEARCH_SETTINGS',
-
-  // ============================================
-  // Legacy/Deprecated Actions (kept for compatibility)
-  // ============================================
-
-  /**
-   * Opens add account screen.
-   * @deprecated Use ADD_ACCOUNT_SETTINGS instead.
-   */
-  // eslint-disable-next-line @typescript-eslint/no-duplicate-enum-values -- backward-compatible alias
-  ADD_ACCOUNT = 'android.settings.ADD_ACCOUNT_SETTINGS',
-
-  /**
-   * Opens NFC payment settings.
-   * @deprecated NFC payment settings are now part of NFC_SETTINGS.
-   */
-  NFC_PAYMENT_SETTINGS = 'android.settings.NFC_PAYMENT_SETTINGS',
-
-  /**
-   * Opens quick launch settings.
-   * @deprecated Quick launch is no longer available in modern Android.
-   */
-  QUICK_LAUNCH_SETTINGS = 'android.settings.QUICK_LAUNCH_SETTINGS',
 }
