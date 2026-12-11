@@ -348,8 +348,6 @@ await IntentLauncher.openIOSSettings({ option: IOSSettings.WiFi });
 
 Not supported. This plugin uses native platform APIs.
 
-## API
-
 <!-- capgo-related-plugins:start -->
 ## Related Capgo Plugins
 
@@ -364,6 +362,8 @@ If you only need one isolated capability from this plugin without the full featu
 - [`@capgo/capacitor-permissions`](https://github.com/Cap-go/capacitor-permissions) ([docs](https://capgo.app/docs/plugins/permissions/)) — `openSettings({ type: 'application' | 'notifications' })` to send users to app or notification settings when a permission is denied. Use `capacitor-native-settings` when you need 50+ specific OS settings screens (Wi-Fi, Bluetooth, Battery Optimization, Location, Accessibility, etc.).
 
 <!-- capgo-related-plugins:end -->
+
+## API
 
 <docgen-index>
 
