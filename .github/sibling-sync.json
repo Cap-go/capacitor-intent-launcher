@@ -1,0 +1,18 @@
+{
+  "selfRepo": "Cap-go/capacitor-intent-launcher",
+  "selfPlugin": "@capgo/capacitor-intent-launcher",
+  "peers": [
+    {
+      "peerRepo": "Cap-go/capacitor-native-settings",
+      "peerBranch": "main",
+      "peerPlugin": "@capgo/capacitor-native-settings",
+      "role": "parent",
+      "sharedScope": [
+        "Opening iOS and Android system settings screens safely"
+      ],
+      "outOfScope": [],
+      "lastReviewedPeerSha": "13a803abae4b71e3f76cb0fb2d56bd6091993274",
+      "recordedAt": "2026-12-11T12:00:00.000Z"
+    }
+  ]
+}

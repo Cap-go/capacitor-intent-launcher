@@ -350,6 +350,21 @@ Not supported. This plugin uses native platform APIs.
 
 ## API
 
+<!-- capgo-related-plugins:start -->
+## Related Capgo Plugins
+
+### Looking for a smaller, single-purpose plugin?
+
+If you only need one isolated capability from this plugin without the full feature set:
+
+- [`@capgo/capacitor-native-settings`](https://github.com/Cap-go/capacitor-native-settings) ([docs](https://capgo.app/docs/plugins/native-settings/)) — Focused alternative if you only need Opening native iOS and Android system settings screens (Wi-Fi, Bluetooth, App Details, Notifications, Location, Accessibility, Battery, etc.). Dedicated, strongly-typed cross-platform API (`open`, `openAndroid`, `openIOS` with `AndroidSettings` and `IOSSettings` enums) without raw Android intent plumbing.
+
+### Complementary Capgo plugins
+
+- [`@capgo/capacitor-permissions`](https://github.com/Cap-go/capacitor-permissions) ([docs](https://capgo.app/docs/plugins/permissions/)) — `openSettings({ type: 'application' | 'notifications' })` to send users to app or notification settings when a permission is denied. Use `capacitor-native-settings` when you need 50+ specific OS settings screens (Wi-Fi, Bluetooth, Battery Optimization, Location, Accessibility, etc.).
+
+<!-- capgo-related-plugins:end -->
+
 <docgen-index>
 
 * [`startActivityAsync(...)`](#startactivityasync)
