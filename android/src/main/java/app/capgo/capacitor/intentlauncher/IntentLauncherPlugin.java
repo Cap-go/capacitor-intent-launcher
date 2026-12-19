@@ -26,7 +26,7 @@ import org.json.JSONObject;
 @CapacitorPlugin(name = "IntentLauncher")
 public class IntentLauncherPlugin extends Plugin {
 
-    private final String pluginVersion = "9.0.1";
+    private final String pluginVersion = "9.0.2";
 
     @PluginMethod
     public void startActivityAsync(PluginCall call) {
